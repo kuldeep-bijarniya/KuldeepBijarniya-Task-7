@@ -1,0 +1,269 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    width: 100%;
+    min-height: 70px;
+    margin-top: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6%;
+}
+
+.logo {
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nav-content a {
+    text-decoration: none;
+    color: rgb(48, 46, 46);
+}
+
+.nav-content a:hover {
+    color: #36B8FF;
+}
+
+.username {
+    height: 45px;
+    width: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #36B8FF;
+    background-color: #E8F7FF;
+    border-radius: 10px;
+}
+
+
+/* ================= MAIN BODY ================= */
+
+.body-continor {
+    width: 80%;
+    max-width: 1200px;
+
+    margin: 5vh auto 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+
+/* ================= LEFT CONTENT ================= */
+
+.continor-1 {
+    width: 50%;
+}
+
+.continor-1 h1 {
+    color: rgb(54, 52, 52);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 0.9;
+    margin: 0 0 10px;
+}
+
+.continor-1 h2 {
+    color: #3db1f0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 0.9;
+    margin: 10px 0 20px;
+}
+
+.continor-1 p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.continor-1 button {
+    background-color: #3db1f0;
+    color: white;
+
+    height: 50px;
+    width: 200px;
+
+    border-radius: 10px;
+    border: none;
+
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.continor-1 button:hover {
+    background-color: #209bd8;
+}
+
+
+/* ================= RIGHT IMAGE ================= */
+
+.continor-2 {
+    width: 50%;
+}
+
+.continor-2 img {
+    width: 100%;
+    max-height: 550px;
+
+    display: block;
+
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-content {
+        gap: 12px;
+    }
+
+    .body-continor {
+        width: 90%;
+        gap: 30px;
+    }
+
+    .continor-1 h1,
+    .continor-1 h2 {
+        font-size: 2.2rem;
+    }
+
+    .continor-1 p {
+        font-size: 1rem;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 670px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        min-height: 60px;
+
+        padding: 0 5%;
+
+        margin-top: 10px;
+    }
+
+    .nav-content {
+        display: none;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .username {
+        width: 90px;
+        height: 40px;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .body-continor {
+        width: 90%;
+
+        margin: 40px auto 0;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 30px;
+    }
+
+    .continor-1 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .continor-1 h1,
+    .continor-1 h2 {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .continor-1 p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .continor-1 button {
+        width: 200px;
+        max-width: 100%;
+    }
+
+
+    /* IMAGE */
+
+    .continor-2 {
+        width: 100%;
+    }
+
+    .continor-2 img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .username {
+        width: 80px;
+        height: 38px;
+        font-size: 14px;
+    }
+
+    .body-continor {
+        margin-top: 30px;
+    }
+
+    .continor-1 h1,
+    .continor-1 h2 {
+        font-size: 1.7rem;
+    }
+
+    .continor-1 p {
+        font-size: 0.95rem;
+    }
+}
